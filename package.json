@@ -1,0 +1,24 @@
+{
+  "name": "com.ds.datastructures",
+  "version": "1.0.1",
+  "displayName": "DS DataStructures",
+  "description": "High-performance data structures: ListDict, LListDict, MinHeap, PooledLinkedList, SlotMap, LRUCache, Graph, BillBoard, and more.",
+  "unity": "2022.3",
+  "keywords": [
+    "data-structures",
+    "collections",
+    "listdict",
+    "slotmap",
+    "minheap"
+  ],
+  "author": {
+    "name": "DS"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Usage",
+      "description": "Add and look up entries in a ListDict.",
+      "path": "Samples~/BasicUsage"
+    }
+  ]
+}

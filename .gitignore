@@ -1,0 +1,12 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/bin/
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.user
+*.suo
